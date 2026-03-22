@@ -11,4 +11,5 @@ wheels/
 
 .env
 .mypy_cache
+.DS_Store
 
